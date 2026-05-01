@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<a href="/">Back</a>
+
+<h2 th:text="${post.title}"></h2>
+<p th:text="${post.body}"></p>
+
+<h3>Comments</h3>
+
+<div th:each="c : ${post.comments}">
+    <b th:text="${c.name}"></b>
+    <p th:text="${c.message}"></p>
+</div>
+
+<h3>Add Comment</h3>
+
+<form action="/comment" method="post">
+    <input type="hidden" name="postId" th:value="${post.id}">
+    <input name="name" required><br>
+    <textarea name="message" required></textarea><br>
+    <button>Add Comment</button>
+</form>
+
+</body>
+</html>

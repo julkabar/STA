@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Login</title>
+    <script>
+        function validate() {
+            let u = document.getElementById("username").value;
+            let p = document.getElementById("password").value;
+
+            let btn = document.getElementById("btn");
+
+            if (u === "") {
+                document.getElementById("uErr").innerText =
+                    "The username is required and cannot be empty";
+                btn.disabled = true;
+                return;
+            } else {
+                document.getElementById("uErr").innerText = "";
+            }
+
+            if (p === "") {
+                document.getElementById("pErr").innerText =
+                    "The Password is required and cannot be empty";
+                btn.disabled = true;
+                return;
+            } else {
+                document.getElementById("pErr").innerText = "";
+            }
+
+            btn.disabled = false;
+        }
+    </script>
+</head>
+<body>
+
+<h2>Login</h2>
+
+<form action="/login" method="post">
+    <input id="username" name="username" placeholder="Username" onkeyup="validate()"><br>
+    <span id="uErr" style="color:red"></span><br>
+
+    <input id="password" type="password" name="password" placeholder="Password" onkeyup="validate()"><br>
+    <span id="pErr" style="color:red"></span><br>
+
+    <button id="btn" disabled>Log In</button>
+</form>
+
+<p style="color:red;" th:text="${error}"></p>
+
+<a href="/register">Register</a> |
+<a href="/forgot-password">Forgot Password?</a>
+
+</body>
+</html>

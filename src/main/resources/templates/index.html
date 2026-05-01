@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Home</title>
+</head>
+<body>
+
+<h1>Dashboard</h1>
+
+<a href="/profile">My Profile</a> |
+<a href="/logout">Logout</a>
+
+<p style="color:green;" th:text="${success}"></p>
+
+<h2>Add New Post</h2>
+
+<form action="/post" method="post">
+    <input name="title" required placeholder="Title"><br>
+    <input name="description" required placeholder="Description"><br>
+    <textarea name="body" required></textarea><br>
+    <button>Add Post</button>
+</form>
+
+<hr>
+
+<h2>Posts</h2>
+
+<div th:each="p : ${posts}">
+    <a th:href="@{'/post/' + ${p.id}}" th:text="${p.title}"></a>
+    <p th:text="${p.description}"></p>
+</div>
+
+</body>
+</html>

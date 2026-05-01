@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<h2>Your Profile</h2>
+
+<a href="/">Home</a> |
+<a href="/logout">Logout</a>
+
+<form action="/profile" method="post">
+
+    Username:<br>
+    <input name="username" th:value="${user.username}" readonly><br>
+
+    Email:<br>
+    <input name="email" th:value="${user.email}"><br>
+
+    First Name:<br>
+    <input name="firstName" th:value="${user.firstName}"><br>
+
+    Last Name:<br>
+    <input name="lastName" th:value="${user.lastName}"><br>
+
+    Age:<br>
+    <input name="age" th:value="${user.age}"><br>
+
+    Gender:<br>
+    <input name="gender" th:value="${user.gender}"><br>
+
+    Address:<br>
+    <input name="address" th:value="${user.address}"><br>
+
+    Website:<br>
+    <input name="website" th:value="${user.website}"><br>
+
+    <button>Update Profile</button>
+</form>
+
+<p style="color:green;" th:text="${success}"></p>
+
+</body>
+</html>

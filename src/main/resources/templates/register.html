@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Register</title>
+    <script>
+        function validate() {
+            let u = document.getElementById("username").value;
+            let e = document.getElementById("email").value;
+            let p = document.getElementById("password").value;
+            let c = document.getElementById("confirm").value;
+
+            let btn = document.getElementById("btn");
+
+            if (u === "") {
+                err.innerText = "The username is required and cannot be empty";
+                btn.disabled = true;
+                return;
+            }
+
+            if (e === "") {
+                err.innerText = "The email is required and cannot be empty";
+                btn.disabled = true;
+                return;
+            }
+
+            if (!e.includes("@")) {
+                err.innerText = "The email address is not valid";
+                btn.disabled = true;
+                return;
+            }
+
+            if (c === "") {
+                err.innerText = "The confirm password is required and cannot be empty";
+                btn.disabled = true;
+                return;
+            }
+
+            if (p !== c) {
+                err.innerText = "The password and its confirm are not the same";
+                btn.disabled = true;
+                return;
+            }
+
+            err.innerText = "";
+            btn.disabled = false;
+        }
+    </script>
+</head>
+<body>
+
+<h2>Registration</h2>
+
+<form action="/register" method="post">
+    <input id="username" name="username" placeholder="Username" onkeyup="validate()"><br>
+    <input id="email" name="email" placeholder="Email" onkeyup="validate()"><br>
+    <input id="password" type="password" name="password" placeholder="Password" onkeyup="validate()"><br>
+    <input id="confirm" type="password" name="confirmPassword" placeholder="Confirm Password" onkeyup="validate()"><br>
+
+    <span id="err" style="color:red"></span><br>
+
+    <button id="btn" disabled>Register Now</button>
+</form>
+
+<p style="color:green;" th:text="${success}"></p>
+
+</body>
+</html>
