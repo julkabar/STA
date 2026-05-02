@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Reset token_17d17a61-85bf-4cb8-b338-120aec7</name>
+   <tag></tag>
+   <elementGuidId>936f6111-af9a-4281-a8a5-4aa2eeb37ffb</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>span</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Reset token:17d17a61-85bf-4cb8-b338-120aec727c2f&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>99c485a3-7a90-4e25-ad29-1fa2737dbae3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Reset token:17d17a61-85bf-4cb8-b338-120aec727c2f</value>
+      <webElementGuid>a09b2895-f0d5-4394-8b40-004523c8a547</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-ca0085844b5d46d487a38777c3ec404b</value>
+      <webElementGuid>528fab07-16b3-4e8b-a7fe-092ff22fb349</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//span</value>
+      <webElementGuid>90b85ec0-0ecf-437c-b42c-f85fc64f0a12</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//span</value>
+      <webElementGuid>3c12af67-abdf-46a7-82cc-1c6f000b28fe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Reset token:17d17a61-85bf-4cb8-b338-120aec727c2f' or . = 'Reset token:17d17a61-85bf-4cb8-b338-120aec727c2f')]</value>
+      <webElementGuid>5cc9d543-1f74-4ca0-b0a0-c4ea356756d3</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

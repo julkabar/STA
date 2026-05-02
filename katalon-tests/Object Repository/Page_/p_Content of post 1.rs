@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>p_Content of post 1</name>
+   <tag></tag>
+   <elementGuidId>f06c0a6e-17b9-43a2-bf9a-cd149f3b5d5f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//body/p</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>body > p</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Content of post 1&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>8bfb8a7e-23fa-4c67-b5a2-ba2afb7d7ed8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Content of post 1</value>
+      <webElementGuid>0184af1d-c8a7-4e4d-89ae-a2e5fd04a976</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-03c2fb10c5bf6e29b6240adaba61614b</value>
+      <webElementGuid>6f85e83f-dec2-4b19-ad06-029864ade830</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//body/p</value>
+      <webElementGuid>6e5b0cdc-875a-41b7-aa3c-6e388ee17f8e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//body/p</value>
+      <webElementGuid>c698f27c-c6ad-4a36-aee5-dbeb263e182c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[(text() = 'Content of post 1' or . = 'Content of post 1')]</value>
+      <webElementGuid>6b20079f-1934-45ab-8884-35e1a8e57983</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
